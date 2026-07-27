@@ -12,7 +12,7 @@
             </DockerEnvVarImpl>
             <DockerEnvVarImpl>
               <option name="name" value="KAFKA_ADVERTISED_LISTENERS" />
-              <option name="value" value="PLAINTEXT://kafka:9092,EXTERNAL://localhost:9094" />
+              <option name="value" value="PLAINTEXT://kafka:9092,EXTERNAL://kafka:9094" />
             </DockerEnvVarImpl>
             <DockerEnvVarImpl>
               <option name="name" value="KAFKA_CONTROLLER_LISTENER_NAMES" />
@@ -37,6 +37,10 @@
             <DockerEnvVarImpl>
               <option name="name" value="KAFKA_PROCESS_ROLES" />
               <option name="value" value="controller,broker" />
+            </DockerEnvVarImpl>
+            <DockerEnvVarImpl>
+              <option name="name" value="KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR" />
+              <option name="value" value="1" />
             </DockerEnvVarImpl>
           </list>
         </option>

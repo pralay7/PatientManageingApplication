@@ -1,0 +1,33 @@
+server:
+  port: 4005 # Gateway listens on port 4004
+#this is an api gateway through which the frontend can interact which the front end will interact with the backend
+# the front end dosent need to know exactly where the backend is
+spring:
+  cloud:
+    gateway:
+      routes:
+        - id: auth-service-route
+          uri : http://auth-service:4004
+          predicates :
+            - Path=/auth/**
+          filters:
+              - StripPrefix=1
+
+
+        # if the request comes for a service through Route for /api/patients/** it will direct the request
+        # to the patient service running on the concerned port
+        - id: patient-service-route
+          uri: http://patient-service:4000
+          predicates:
+            - Path=/api/patients/**
+          filters:
+            - StripPrefix=1
+
+        # Route for /api/docs/patients to patient-service /v3/api-docs
+        - id: api-docs-patient-route
+          uri: http://patient-service:4000
+          predicates:
+            - Path=/api-docs/patients
+          filters:
+            - RewritePath=/api-docs/patients,/v3/api-docs
+

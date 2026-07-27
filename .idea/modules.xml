@@ -2,6 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/Analytics_service/Analytics_service.iml" filepath="$PROJECT_DIR$/Analytics_service/Analytics_service.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/PatientManagentSystem.iml" filepath="$PROJECT_DIR$/.idea/PatientManagentSystem.iml" />
       <module fileurl="file://$PROJECT_DIR$/Patient_service/Patient_service.iml" filepath="$PROJECT_DIR$/Patient_service/Patient_service.iml" />
       <module fileurl="file://$PROJECT_DIR$/billing-service/billing-service.iml" filepath="$PROJECT_DIR$/billing-service/billing-service.iml" />
